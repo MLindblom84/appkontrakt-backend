@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: appkontrakt-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: RESEND_API_KEY
+        sync: false
+      - key: BANKID_API_URL
+        sync: false
